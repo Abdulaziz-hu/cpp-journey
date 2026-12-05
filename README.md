@@ -26,12 +26,12 @@ Let's have fun programming :)
 > }
 > ```
 > </details>
-## Projects (index)
+## Projects index
 
 - 
 
-## Learnings (index)
-- **[01-basics-and-io](./learning/01-basics-and-io)** – Short description of what it does.
+## Learning index
+- **[01-Variables and data types](./learning/01_variables_and_basic_data_types)** - The basic variables, data types, and how to use them.
 
 ## Credits (Tutorials, Documentations, and more)
 - **Bro Code**
