@@ -1,0 +1,22 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.so
+*.dylib
+*.dll
+
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
