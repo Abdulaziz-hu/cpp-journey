@@ -4,7 +4,7 @@
 
 int main(){
 
-    // intger (whole numbers)
+    // integer (whole numbers)
     int age = 21;
     int year = 2005;
     int days = 7.5; // using a (int) while assigning a decimal number will cuttoff the decimal number (7.5 => 7)
